@@ -1,117 +1,136 @@
-/* Task 5: Body serif font, size, line-height, and colour name background */
+/* ---------- Text, colours and units ---------- */
 body {
-    font-family: Georgia, serif;
-    font-size: 17px;
-    line-height: 1.5;
-    background-color: beige;
-    color: #2c2c2c;
-    margin: 0;
-    padding: 0;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+  background-color: honeydew;   /* colour name */
+  color: #1f2d2d;
 }
 
-/* Task 4 & 5: ID selector and rgb() colour for header background */
 #site-header {
-    background-color: rgb(62, 39, 35);
-    color: #fff8e7;
-    text-align: center;
-    padding: 30px 20px;
+  background-color: rgb(30, 90, 90);   /* rgb() colour */
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
 }
 
-/* Task 5: h1 font size (rem) and letter spacing (px) */
 h1 {
-    font-size: 3rem;
-    letter-spacing: 3px;
-    margin: 0 0 8px 0;
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0;
 }
 
-.container {
-    width: 90%;
-    margin: 25px auto;
-}
-
-section {
-    margin-bottom: 35px;
-}
-
-/* Task 5: h2 right-aligned with dotted underline */
 h2 {
-    text-align: right;
-    text-decoration: underline;
-    text-decoration-style: dotted;
-    color: rgb(93, 64, 55);
-    margin-bottom: 20px;
+  text-align: right;
+  text-decoration: underline;
+  text-decoration-style: dotted;
 }
 
-/* Default h3 colour (will be crossed out on Maths Magic due to inline style) */
-h3 {
-    color: rgb(46, 125, 50);
-    margin-top: 0;
+main {
+  width: 90%;
+  margin: 0 auto;
 }
 
-h3 i {
-    margin-right: 6px;
-}
-
-/* Task 5: hsl() colour for book prices */
-.price {
-    color: hsl(14, 85%, 40%);
-}
-
-/* Task 4, 5 & 6: .book-card width in %, box model, and inline-block layout */
+/* ---------- Book cards ---------- */
 .book-card {
-    display: inline-block;
-    vertical-align: top;
-    width: 30%;
-    box-sizing: border-box;
-    background-color: #fffdf7;
-    border: 3px dashed #8d6e63;
-    border-radius: 12px;
-    padding: 15px;
-    margin: 10px;
+  width: 30%;
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  border: 3px dashed #1e5a5a;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+  background-color: #ffffff;
 }
 
-/* Task 6: Contact list with square bullets and 10px space between items */
+.book-card h3 {
+  margin-top: 0;
+  color: #1e5a5a;
+}
+
+.price {
+  color: hsl(20, 80%, 40%);   /* hsl() colour */
+}
+
+/* ---------- Contact list ---------- */
 .contact-list {
-    list-style-type: square;
-    padding-left: 25px;
+  list-style-type: square;
 }
 
 .contact-list li {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .contact-list i {
-    margin-right: 8px;
-    color: rgb(93, 64, 55);
+  margin-right: 6px;
 }
 
-/* Task 5 & 6: Buttons with em padding, rounded corners, custom border, and :hover change */
-.button-group {
-    margin-top: 20px;
+/* ---------- Buttons ---------- */
+.button-row {
+  text-align: center;
+  margin: 2rem 0;
 }
 
-.btn {
-    padding: 0.6em 1.3em;
-    border-radius: 8px;
-    border: 2px solid rgb(62, 39, 35);
-    background-color: #fffdf7;
-    color: rgb(62, 39, 35);
-    font-family: Georgia, serif;
-    font-size: 1rem;
-    cursor: pointer;
-    margin-right: 12px;
+button {
+  padding: 0.6em 1.4em;
+  border: 2px solid #1e5a5a;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e5a5a;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0 0.5em;
 }
 
-.btn:hover {
-    background-color: rgb(62, 39, 35);
-    color: #fffdf7;
+button:hover {
+  background-color: #1e5a5a;
+  color: #ffffff;
 }
 
-/* Footer styling */
+/* ---------- Footer ---------- */
 footer {
-    text-align: center;
-    padding: 15px;
-    background-color: rgb(230, 220, 200);
-    color: rgb(62, 39, 35);
-    margin-top: 40px;
+  background-color: rgb(30, 90, 90);
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ---------- Extra interactivity (CSS only) ---------- */
+.book-card {
+  transition: transform 0.25s, box-shadow 0.25s, background-color 0.25s;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(30, 90, 90, 0.3);
+  background-color: #e6f7f3;
+}
+
+.contact-list li {
+  transition: color 0.2s, margin-left 0.2s;
+}
+
+.contact-list li:hover {
+  color: #1e5a5a;
+  margin-left: 8px;
+}
+
+button {
+  transition: background-color 0.25s, color 0.25s, transform 0.15s;
+}
+
+button:hover {
+  transform: scale(1.06);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button:focus-visible {
+  outline: 3px solid hsl(20, 80%, 40%);
+  outline-offset: 3px;
 }
