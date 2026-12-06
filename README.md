@@ -1,7 +1,7 @@
 # PageNest Sample Bookstore Page
 
-**Name:** [Write your name here]  
-**Registration / roll number:** [Write your number here]
+**Name:** [Aman Kumar]  
+**Registration :** [ 261810700037]
 
 PageNest is a sample bookstore practice page built with HTML and CSS.
 
