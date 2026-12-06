@@ -1,0 +1,117 @@
+/* Task 5: Body serif font, size, line-height, and colour name background */
+body {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: beige;
+    color: #2c2c2c;
+    margin: 0;
+    padding: 0;
+}
+
+/* Task 4 & 5: ID selector and rgb() colour for header background */
+#site-header {
+    background-color: rgb(62, 39, 35);
+    color: #fff8e7;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Task 5: h1 font size (rem) and letter spacing (px) */
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin: 0 0 8px 0;
+}
+
+.container {
+    width: 90%;
+    margin: 25px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+/* Task 5: h2 right-aligned with dotted underline */
+h2 {
+    text-align: right;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    color: rgb(93, 64, 55);
+    margin-bottom: 20px;
+}
+
+/* Default h3 colour (will be crossed out on Maths Magic due to inline style) */
+h3 {
+    color: rgb(46, 125, 50);
+    margin-top: 0;
+}
+
+h3 i {
+    margin-right: 6px;
+}
+
+/* Task 5: hsl() colour for book prices */
+.price {
+    color: hsl(14, 85%, 40%);
+}
+
+/* Task 4, 5 & 6: .book-card width in %, box model, and inline-block layout */
+.book-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    box-sizing: border-box;
+    background-color: #fffdf7;
+    border: 3px dashed #8d6e63;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* Task 6: Contact list with square bullets and 10px space between items */
+.contact-list {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+}
+
+.contact-list i {
+    margin-right: 8px;
+    color: rgb(93, 64, 55);
+}
+
+/* Task 5 & 6: Buttons with em padding, rounded corners, custom border, and :hover change */
+.button-group {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 0.6em 1.3em;
+    border-radius: 8px;
+    border: 2px solid rgb(62, 39, 35);
+    background-color: #fffdf7;
+    color: rgb(62, 39, 35);
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 12px;
+}
+
+.btn:hover {
+    background-color: rgb(62, 39, 35);
+    color: #fffdf7;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgb(230, 220, 200);
+    color: rgb(62, 39, 35);
+    margin-top: 40px;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageNest | Sample Bookstore Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <header id="site-header">
+    <h1>PageNest</h1>
+    <p>Your imaginary corner for good books.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About the Store</h2>
+      <p><strong>Free delivery on your 1<sup>st</sup> order.</strong></p>
+      <p>A good book is <em>always</em> a good friend.</p>
+      <p><i>Pustak hi sachcha mitra hai.</i></p>
+      <p><em>This is a practice page and <strong>does not sell real books</strong>.</em></p>
+    </section>
+
+    <section>
+      <h2>Featured Books</h2>
+      <div class="book-card">
+        <h3><i class="fa-solid fa-book" aria-hidden="true"></i> The Little Coder</h3>
+        <p>A simple introduction to computers and coding.</p>
+        <b class="price">₹ 199</b>
+      </div>
+      <div class="book-card">
+        <h3><i class="fa-solid fa-book" aria-hidden="true"></i> Chemistry Made Easy</h3>
+        <p>A quick guide to H<sub>2</sub>SO<sub>4</sub> and more.</p>
+        <b class="price">₹ 249</b>
+      </div>
+      <div class="book-card">
+        <h3 style="color: #9b4d31;"><i class="fa-solid fa-book" aria-hidden="true"></i> Maths Magic</h3>
+        <p>A fun way to explore x<sup>3</sup> + y<sup>3</sup>.</p>
+        <b class="price">₹ 299</b>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> books@example.com</li>
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Shop No. 0</li>
+      </ul>
+    </section>
+
+    <div class="button-row">
+      <button type="button">Browse Books</button>
+      <button type="button">View Offers</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© PageNest — practice page by [Aman Kumar ] Registration number: [261810700037].</p>
+  </footer>
+
+  <!-- Inline styles have higher priority than matching rules in style.css, so the Maths Magic color rule is crossed out in DevTools. -->
+  <!-- A padding change made in DevTools is temporary. Refresh reloads the saved style.css and removes the live change. -->
+</body>
+</html>
