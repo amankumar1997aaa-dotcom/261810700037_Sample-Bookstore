@@ -4,8 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PageNest | Sample Bookstore Page</title>
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- 1. External CSS -->
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- 2. Internal CSS -->
   <style>
     footer {
       font-style: italic;
@@ -13,6 +19,7 @@
   </style>
 </head>
 <body>
+
   <header id="site-header">
     <h1>PageNest</h1>
     <p>Your imaginary corner for good books.</p>
@@ -21,37 +28,42 @@
   <main>
     <section>
       <h2>About the Store</h2>
-      <p><strong>Free delivery on your 1<sup>st</sup> order.</strong></p>
-      <p>A good book is <em>always</em> a good friend.</p>
-      <p><i>Pustak hi sachcha mitra hai.</i></p>
-      <p><em>This is a practice page and <strong>does not sell real books</strong>.</em></p>
+      <p>
+        <strong>Free delivery on your 1<sup>st</sup> order</strong>.
+        A good book is <em>always</em> a good friend.
+        <i>Pustak hi sachcha mitra hai</i>.
+      </p>
+      <p>
+        <em>This is a practice page and <strong>does not sell real books</strong>.</em>
+      </p>
     </section>
 
     <section>
       <h2>Featured Books</h2>
+
       <div class="book-card">
-        <h3><i class="fa-solid fa-book" aria-hidden="true"></i> The Little Coder</h3>
-        <p>A simple introduction to computers and coding.</p>
-        <b class="price">₹ 199</b>
+        <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+        <p>Learn coding step by step with easy examples. Price: <b class="price">₹ 149</b></p>
       </div>
+
       <div class="book-card">
-        <h3><i class="fa-solid fa-book" aria-hidden="true"></i> Chemistry Made Easy</h3>
-        <p>A quick guide to H<sub>2</sub>SO<sub>4</sub> and more.</p>
-        <b class="price">₹ 249</b>
+        <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+        <p>Easy notes on H<sub>2</sub>SO<sub>4</sub> and other lab chemicals. Price: <b class="price">₹ 229</b></p>
       </div>
+
       <div class="book-card">
-        <h3 style="color: #9b4d31;"><i class="fa-solid fa-book" aria-hidden="true"></i> Maths Magic</h3>
-        <p>A fun way to explore x<sup>3</sup> + y<sup>3</sup>.</p>
-        <b class="price">₹ 299</b>
+        <!-- 3. Inline CSS -->
+        <h3 style="color: crimson;"><i class="fa-solid fa-book"></i> Maths Magic</h3>
+        <p>Fun tricks and puzzles with x<sup>3</sup> + y<sup>3</sup>. Price: <b class="price">₹ 159</b></p>
       </div>
     </section>
 
     <section>
       <h2>Contact</h2>
       <ul class="contact-list">
-        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> books@example.com</li>
-        <li><i class="fa-solid fa-phone" aria-hidden="true"></i> 00000 00000</li>
-        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Shop No. 0</li>
+        <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+        <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+        <li><i class="fa-solid fa-store"></i> Shop No. 0</li>
       </ul>
     </section>
 
@@ -62,10 +74,10 @@
   </main>
 
   <footer>
-    <p>© PageNest — practice page by [Aman Kumar ] Registration number: [261810700037].</p>
+    &copy; PageNest — practice page by Aman Kumar Regestration Number: 261810700037
+
   </footer>
 
-  <!-- Inline styles have higher priority than matching rules in style.css, so the Maths Magic color rule is crossed out in DevTools. -->
-  <!-- A padding change made in DevTools is temporary. Refresh reloads the saved style.css and removes the live change. -->
 </body>
 </html>
+<!-- Task 7: The inline style on the Maths Magic h3 wins because inline styles have higher specificity than selectors in style.css. Task 8: The padding change disappeared after refresh because Chrome Inspector edits only change the page in the browser's memory, not the saved style.css file. -->
